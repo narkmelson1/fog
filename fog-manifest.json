@@ -1,0 +1,1 @@
+{"id":"/fog/app","name":"Mark's Free Fog App","short_name":"Fog App","start_url":"app.html","scope":"./","display":"standalone","background_color":"#fff1dc","theme_color":"#0f4a57","icons":[{"src":"fog-icon.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"fog-icon.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
