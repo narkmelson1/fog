@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Mark's Free Fog App</title><body style="background:#0f4a57;color:#fff;font:18px sans-serif;padding:20px">Loading the fog...
+<script>
+fetch('app.html',{cache:'no-cache'}).then(r=>r.text()).then(s=>{
+const w=(a,b)=>{s=s.split(a).join(b)},c=document.createElement('canvas').getContext('2d');
+if((!c.filter||window.forceSafari)&&!s.includes('mistSafari')){
+const i=s.indexOf(' const[o,p]=cv(OW,OH)'),j=s.indexOf(' return o}',i)+10,m=s.slice(i,j);
+s=s.slice(0,i)+' return remap(u)}'+s.slice(j);
+w('const load=async t=>',`function remap(u){
+${m}
+const soft=c=>{const[o,x]=cv(c.width,c.height);let n=0;for(const p of[0,-1,1])for(const q of[0,-1,1]){x.globalAlpha=1/++n;x.drawImage(c,q,p)}return o};
+function mistSafari(g,[k,l],t){const day=sun(t)>8.5,[a,x]=cv(CW,CH);x.drawImage(g,CX,CY,CW,CH,0,0,CW,CH);x.globalCompositeOperation='destination-out';x.drawImage(k,0,0);
+const[f,y]=cv(CW,CH);y.drawImage(a,0,0);y.globalCompositeOperation='destination-over';for(let d=1;d<5;d++)for(let i=0;i<8;i++)y.drawImage(a,Math.round(Math.cos(i*Math.PI/4)*d),Math.round(Math.sin(i*Math.PI/4)*d));
+y.fillRect(0,0,CW,CH);if(!day){y.globalCompositeOperation='lighter';y.drawImage(l,0,0)}
+const[u,z]=cv(OW,OH);z.imageSmoothingQuality='high';z.drawImage(soft(soft(f)),0,0,OW,OH);const o=remap(soft(u));o.style.filter='url(#'+(day?'fday':'fnight')+')';o.style.visibility='hidden';return o}
+const load=async t=>`);
+w('can?mist(img,h,t):null','mistSafari(img,h,t)');
+w('o.setOpacity(k===t?.94:0);','{o.setOpacity(k===t?.94:0);o.getElement().style.visibility=k===t?"visible":"hidden"}');
+w("if(!can){$('time')","if(0){$('time')");
+w('<link rel="manifest" href="fog-manifest.json">','');}
+document.open();document.write(s);document.close()}).catch(()=>{document.body.textContent='Could not load. Check your connection and refresh.'})
+</script>
